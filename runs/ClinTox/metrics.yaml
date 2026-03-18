@@ -1,0 +1,14 @@
+dataset_name: ClinTox
+task_type: classification
+num_tasks: 2
+in_dim: 9
+device: cuda:1
+seed: 42
+deterministic: true
+run_dir: /home/tzb/work/molgat/runs/ClinTox
+checkpoint_path: /home/tzb/work/molgat/runs/ClinTox/best.pt
+finished_at: '2026-03-17T12:47:20'
+results:
+  best_epoch: 99.0
+  best_val_auc_mean: 0.6615047138258289
+  best_test_auc_mean: 0.833080040526849

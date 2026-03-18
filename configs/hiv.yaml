@@ -1,0 +1,30 @@
+dataset_name: HIV
+device: cuda:1
+run_dir: runs/HIV
+data_root: data
+
+seed: 42
+deterministic: true
+
+frac_train: 0.8
+frac_val: 0.1
+frac_test: 0.1
+include_chirality: false
+
+epochs: 100
+batch_size: 128
+lr: 0.001
+weight_decay: 0.0
+use_amp: true
+grad_clip_norm: 1.0
+
+early_stopping: true
+patience: 20
+min_delta: 0.0
+
+hidden_dim: 128
+num_layers: 3
+heads: 4
+dropout: 0.1
+attn_dropout: 0.1
+pool: mean

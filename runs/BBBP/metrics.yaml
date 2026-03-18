@@ -1,0 +1,14 @@
+dataset_name: BBBP
+task_type: classification
+num_tasks: 1
+in_dim: 9
+device: cuda:0
+seed: 42
+deterministic: true
+run_dir: /home/tzb/work/molgat/runs/BBBP
+checkpoint_path: /home/tzb/work/molgat/runs/BBBP/best.pt
+finished_at: '2026-03-18T14:08:18'
+results:
+  best_epoch: 63.0
+  best_val_auc_mean: 0.7881646655231561
+  best_test_auc_mean: 0.7443860487338749

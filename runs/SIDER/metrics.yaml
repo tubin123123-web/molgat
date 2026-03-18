@@ -1,0 +1,15 @@
+dataset_name: SIDER
+task_type: classification
+num_tasks: 27
+in_dim: 9
+model_name: gin
+device: cuda:1
+seed: 42
+deterministic: true
+run_dir: /home/tzb/work/molgat/runs/SIDER
+checkpoint_path: /home/tzb/work/molgat/runs/SIDER/best.pt
+finished_at: '2026-03-17T13:51:51'
+results:
+  best_epoch: 90.0
+  best_val_auc_mean: 0.5528604379022449
+  best_test_auc_mean: 0.6247766585894438

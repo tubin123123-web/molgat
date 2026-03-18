@@ -1,0 +1,17 @@
+dataset_name: QM8
+task_type: regression
+num_tasks: 12
+in_dim: 5
+model_name: gin
+device: cuda:1
+seed: 42
+deterministic: true
+run_dir: /home/tzb/work/molgat/runs/${dataset_name}_${model_name}
+checkpoint_path: /home/tzb/work/molgat/runs/${dataset_name}_${model_name}/best.pt
+finished_at: '2026-03-17T15:06:43'
+results:
+  best_val_mae_mean: 0.02127545308108562
+  best_val_rmse_mean: 0.037748319551948455
+  best_test_mae_mean: 0.022847454912470946
+  best_test_rmse_mean: 0.038057944574703316
+  best_epoch: 89
