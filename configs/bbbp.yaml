@@ -1,32 +1,30 @@
-# multimodal_bbbp.yaml
-dataset:
-  name: "bbbp"
-  root_dir: "./data/tzb/data"
-  frac_train: 0.8
-  frac_val: 0.1
-  frac_test: 0.1
+dataset_name: BBBP
+data_root: ./data/tzb/data
+run_dir: runs/BBBP
+device: cuda:2
 
-model:
-  type: "multimodal"
-  graph_type: "gat"           # 图分支使用 GAT
-  graph_hidden_dim: 128
-  graph_num_layers: 3
-  heads: 4
-  attn_dropout: 0.1
-  dropout: 0.1
-  
-  # SMILES 文本分支参数 (vocab_size 和 pad_id 通常在代码里动态传入)
-  smiles_emb_dim: 128
-  smiles_hidden_dim: 256
-  smiles_num_layers: 2
-  smiles_bidirectional: true
-  
-  # 融合层参数
-  fusion_hidden_dim: 256
+seed: 42
+deterministic: true
 
-training:
-  lr: 0.001
-  weight_decay: 0.0001
-  epochs: 50
-  batch_size: 64
-  use_amp: true
+frac_train: 0.8
+frac_val: 0.1
+frac_test: 0.1
+include_chirality: false
+
+epochs: 50
+batch_size: 64
+lr: 0.001
+weight_decay: 0.0001
+use_amp: true
+grad_clip_norm: 1.0
+
+early_stopping: true
+patience: 20
+min_delta: 0.0
+
+hidden_dim: 128
+num_layers: 3
+heads: 4
+dropout: 0.1
+attn_dropout: 0.1
+pool: mean
